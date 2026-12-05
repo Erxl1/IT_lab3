@@ -1,0 +1,4 @@
+﻿file,width,height,faces_found,status,inference_ms,upsample,visual_assessment,error
+frontal.jpg,640,480,1,one_face,117.23,1,,
+side_left.jpg,640,480,1,one_face,115.94,1,,
+side_right.jpg,640,480,1,one_face,116.72,1,,
